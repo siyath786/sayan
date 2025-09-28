@@ -1335,6 +1335,7 @@
   animation-iteration-count: infinite;
 }
 
+
 @keyframes typing {
   0% {
     opacity: 0;
