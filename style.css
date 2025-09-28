@@ -1,0 +1,1372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hide {
+  display: none;
+}
+.show {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.transform1 {
+  transform: translatey(-1400px);
+}
+.maindiv {
+  position: fixed;
+  height: 100vh;
+  width: 100%;
+  background-image: url("img/background.jpg");
+  background-size: cover;
+}
+.baloon1 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon1;
+  animation-duration: 45s;
+  animation-delay: 3s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon1 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1400px) rotatez(40deg);
+  }
+}
+.baloon2 {
+  width: 100px;
+  position: absolute;
+  bottom: -600px;
+  right: 7%;
+  animation-name: baloon2;
+  animation-duration: 45s;
+  animation-delay: 5s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon2 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-40deg);
+  }
+}
+
+.baloon3 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon3;
+  animation-duration: 45s;
+  animation-delay: 8s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon3 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(80deg) translatex(400px);
+  }
+}
+
+.baloon4 {
+  width: 120px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon4;
+  animation-duration: 50s;
+  animation-delay: 15s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon4 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-80deg) translatex(450px);
+  }
+}
+.baloon5 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon5;
+  animation-duration: 45s;
+  animation-delay: 13s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon5 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-120deg) translatex(800px);
+  }
+}
+.baloon6 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon6;
+  animation-duration: 45s;
+  animation-delay: 3s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon6 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(200deg) translatex(500px);
+  }
+}
+.baloon7 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon7;
+  animation-duration: 45s;
+  animation-delay: 24s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon7 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(200deg) translatex(500px);
+  }
+}
+.baloon8 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon8;
+  animation-duration: 45s;
+  animation-delay: 20s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon8 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-120deg) translatex(800px);
+  }
+}
+.baloon9 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon9;
+  animation-duration: 45s;
+  animation-delay: 29s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon9 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-120deg) translatex(800px);
+  }
+}
+.baloon10 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon10;
+  animation-duration: 50s;
+  animation-delay: 34s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon10 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-80deg) translatex(450px);
+  }
+}
+.baloon11 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon11;
+  animation-duration: 45s;
+  animation-delay: 38s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon11 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1600px) rotatez(-40deg);
+  }
+}
+
+.baloon12 {
+  width: 100px;
+  position: absolute;
+  bottom: -300px;
+  left: 5%;
+  animation-name: baloon12;
+  animation-duration: 40s;
+  animation-delay: 42s;
+  animation-iteration-count: infinite;
+}
+@keyframes baloon12 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-1400px) rotatez(40deg);
+  }
+}
+.glitter1 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 0);
+  position: absolute;
+  top: -200px;
+  left: 5%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+.glitter2 {
+  height: 25px;
+  width: 20px;
+  background-color: green;
+  position: absolute;
+  top: -291px;
+  left: 10%;
+  animation-name: glitter2;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter3 {
+  height: 25px;
+  width: 20px;
+  background-color: yellow;
+  position: absolute;
+  top: -237px;
+  left: 15%;
+  animation-name: glitter3;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter4 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 30, 255);
+  position: absolute;
+  top: -244px;
+  left: 20%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter5 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(234, 0, 255);
+  position: absolute;
+  top: -200px;
+  left: 25%;
+  animation-name: glitter5;
+  animation-duration: 5s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter6 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 176, 176);
+  position: absolute;
+  top: -297px;
+  left: 30%;
+  animation-name: glitter6;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter7 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 179);
+  position: absolute;
+  top: -277px;
+  left: 35%;
+  animation-name: glitter7;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter8 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(133, 133, 22);
+  position: absolute;
+  top: -289px;
+  left: 40%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter9 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(28, 255, 51);
+  position: absolute;
+  top: -220px;
+  left: 45%;
+  animation-name: glitter9;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter10 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(22, 169, 76);
+  position: absolute;
+  top: -218px;
+  left: 50%;
+  animation-name: glitter10;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter11 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(192, 24, 24);
+  position: absolute;
+  top: -215px;
+  left: 55%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+
+.glitter12 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 174);
+  position: absolute;
+  top: -212px;
+  left: 60%;
+  animation-name: glitter2;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter13 {
+  height: 25px;
+  width: 20px;
+  background-color: yellow;
+  position: absolute;
+  top: -209px;
+  left: 65%;
+  animation-name: glitter3;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.3s;
+}
+.glitter14 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 30, 255);
+  position: absolute;
+  top: -203px;
+  left: 70%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.1s;
+}
+.glitter15 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(234, 0, 255);
+  position: absolute;
+  top: -300px;
+  left: 75%;
+  animation-name: glitter5;
+  animation-duration: 5s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter16 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 255);
+  position: absolute;
+  top: -200px;
+  left: 80%;
+  animation-name: glitter6;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.4s;
+}
+.glitter17 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 179);
+  position: absolute;
+  top: -300px;
+  left: 85%;
+  animation-name: glitter7;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter18 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 255, 0);
+  position: absolute;
+  top: -220px;
+  left: 90%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.2s;
+}
+.glitter19 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 26);
+  position: absolute;
+  top: -293px;
+  left: 95%;
+  animation-name: glitter9;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter20 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 94);
+  position: absolute;
+  top: -283px;
+  left: 100%;
+  animation-name: glitter10;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.4s;
+}
+.glitter21 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(153, 0, 255);
+  position: absolute;
+  top: -273px;
+  left: 3%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+
+.glitter22 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 0);
+  position: absolute;
+  top: -263px;
+  left: 6%;
+  animation-name: glitter2;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter23 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 255, 0);
+  position: absolute;
+  top: -253px;
+  left: 9%;
+  animation-name: glitter3;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.3s;
+}
+.glitter24 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(247, 0, 255);
+  position: absolute;
+  top: -243px;
+  left: 12%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+}
+.glitter25 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(234, 0, 255);
+  position: absolute;
+  top: -233px;
+  left: 15%;
+  animation-name: glitter5;
+  animation-duration: 5s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter26 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 255);
+  position: absolute;
+  top: -280px;
+  left: 18%;
+  animation-name: glitter6;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter27 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 179);
+  position: absolute;
+  top: -260px;
+  left: 21%;
+  animation-name: glitter7;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter28 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 255, 0);
+  position: absolute;
+  top: -240px;
+  left: 23%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.4s;
+}
+.glitter29 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 26);
+  position: absolute;
+  top: -300px;
+  left: 27%;
+  animation-name: glitter9;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter30 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(101, 255, 158);
+  position: absolute;
+  top: -200px;
+  left: 30%;
+  animation-name: glitter10;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+
+.glitter31 {
+  height: 25px;
+  width: 20px;
+  background-color: red;
+  position: absolute;
+  top: -292px;
+  left: 33%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+.glitter32 {
+  height: 25px;
+  width: 20px;
+  background-color: green;
+  position: absolute;
+  top: -276px;
+  left: 36%;
+  animation-name: glitter2;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter33 {
+  height: 25px;
+  width: 20px;
+  background-color: yellow;
+  position: absolute;
+  top: -300px;
+  left: 39%;
+  animation-name: glitter3;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter34 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 30, 255);
+  position: absolute;
+  top: -300px;
+  left: 41%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter35 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(234, 0, 255);
+  position: absolute;
+  top: -290px;
+  left: 43%;
+  animation-name: glitter5;
+  animation-duration: 5s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter36 {
+  height: 25px;
+  width: 20px;
+  background-color: rgba(0, 176, 176, 0.599);
+  position: absolute;
+  top: -232px;
+  left: 45%;
+  animation-name: glitter6;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter37 {
+  height: 25px;
+  width: 20px;
+  background-color: rgba(255, 0, 179, 0.521);
+  position: absolute;
+  top: -255px;
+  left: 48%;
+  animation-name: glitter7;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter38 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 255, 113);
+  position: absolute;
+  top: -240px;
+  left: 51%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter39 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 221, 255);
+  position: absolute;
+  top: -235px;
+  left: 53%;
+  animation-name: glitter9;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter40 {
+  height: 25px;
+  width: 2px;
+  background-color: rgb(0, 255, 94);
+  position: absolute;
+  top: -220px;
+  left: 57%;
+  animation-name: glitter10;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter41 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 107, 39);
+  position: absolute;
+  top: -215px;
+  left: 60%;
+  animation-name: glitter10;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+
+.glitter42 {
+  height: 25px;
+  width: 20px;
+  background-color: red;
+  position: absolute;
+  top: -200px;
+  left: 63%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+.glitter43 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(44, 250, 44);
+  position: absolute;
+  top: -210px;
+  left: 66%;
+  animation-name: glitter2;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter44 {
+  height: 25px;
+  width: 20px;
+  background-color: yellow;
+  position: absolute;
+  top: -225px;
+  left: 69%;
+  animation-name: glitter3;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+.glitter45 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 30, 255);
+  position: absolute;
+  top: -285px;
+  left: 72%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter46 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(237, 44, 255);
+  position: absolute;
+  top: -275px;
+  left: 75%;
+  animation-name: glitter5;
+  animation-duration: 4s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter47 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 176, 176);
+  position: absolute;
+  top: -300px;
+  left: 78%;
+  animation-name: glitter6;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter48 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 179);
+  position: absolute;
+  top: -200px;
+  left: 81%;
+  animation-name: glitter7;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+}
+.glitter49 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 255, 0);
+  position: absolute;
+  top: -220px;
+  left: 84%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter50 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(42, 246, 62);
+  position: absolute;
+  top: -260px;
+  left: 87%;
+  animation-name: glitter9;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter51 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 94);
+  position: absolute;
+  top: -270px;
+  left: 90%;
+  animation-name: glitter10;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+}
+.glitter52 {
+  height: 25px;
+  width: 20px;
+  background-color: red;
+  position: absolute;
+  top: -300px;
+  left: 93%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+.glitter53 {
+  height: 25px;
+  width: 20px;
+  background-color: green;
+  position: absolute;
+  top: -210px;
+  left: 96%;
+  animation-name: glitter2;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter54 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(8, 0, 255);
+  position: absolute;
+  top: -220px;
+  left: 99%;
+  animation-name: glitter3;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+.glitter55 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 18, 154);
+  position: absolute;
+  top: -280px;
+  left: 0%;
+  animation-name: glitter4;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter56 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(234, 0, 255);
+  position: absolute;
+  top: -300px;
+  left: 2%;
+  animation-name: glitter5;
+  animation-duration: 4s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter57 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(21, 136, 136);
+  position: absolute;
+  top: -230px;
+  left: 100%;
+  animation-name: glitter6;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter58 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(241, 47, 183);
+  position: absolute;
+  top: -250px;
+  left: 53%;
+  animation-name: glitter7;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+}
+.glitter59 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 136);
+  position: absolute;
+  top: -300px;
+  left: 59%;
+  animation-name: glitter8;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter60 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(145, 123, 0);
+  position: absolute;
+  top: -200px;
+  left: 98%;
+  animation-name: glitter9;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter61 {
+  height: 25px;
+  width: 2px;
+  background-color: rgb(0, 255, 94);
+  position: absolute;
+  top: -230px;
+  left: 59%;
+  animation-name: glitter1;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+}
+.glitter62 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 255, 94);
+  position: absolute;
+  top: -200px;
+  left: 62%;
+  animation-name: glitter2;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+
+.glitter63 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 0);
+  position: absolute;
+  top: -250px;
+  left: 72%;
+  animation-name: glitter3;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+.glitter64 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(43, 255, 43);
+  position: absolute;
+  top: -229px;
+  left: 88%;
+  animation-name: glitter4;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter65 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(228, 228, 0);
+  position: absolute;
+  top: -275px;
+  left: 70%;
+  animation-name: glitter4;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+.glitter66 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(0, 14, 123);
+  position: absolute;
+  top: -205px;
+  left: 14%;
+  animation-name: glitter5;
+  animation-duration: 5s;
+  animation-delay: 0.3s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter67 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(64, 0, 120);
+  position: absolute;
+  top: -300px;
+  left: 25%;
+  animation-name: glitter6;
+  animation-duration: 4s;
+  animation-delay: 0.2s;
+  animation-iteration-count: 1;
+}
+.glitter68 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(110, 255, 255);
+  position: absolute;
+  top: -200px;
+  left: 69%;
+  animation-name: glitter7;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+.glitter69 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(255, 0, 179);
+  position: absolute;
+  top: -220px;
+  left: 81%;
+  animation-name: glitter8;
+  animation-duration: 6s;
+  animation-iteration-count: 1;
+}
+.glitter70 {
+  height: 25px;
+  width: 20px;
+  background-color: rgb(239, 239, 102);
+  position: absolute;
+  top: -290px;
+  left: 84%;
+  animation-name: glitter9;
+  animation-duration: 5s;
+  animation-iteration-count: 1;
+  animation-delay: 0.5s;
+}
+
+@keyframes glitter1 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(260deg) rotatey(360deg);
+  }
+}
+@keyframes glitter2 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(130deg);
+  }
+}
+@keyframes glitter3 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(-260deg);
+  }
+}
+@keyframes glitter4 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(300deg);
+  }
+}
+@keyframes glitter5 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(260deg) rotatey(-360deg);
+  }
+}
+
+@keyframes glitter6 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(360deg) rotatey(360deg);
+  }
+}
+@keyframes glitter7 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(360deg);
+  }
+}
+@keyframes glitter8 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(360deg) rotatex(20deg) rotatey(360deg);
+  }
+}
+@keyframes glitter9 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(360deg) rotatey(240deg);
+  }
+}
+@keyframes glitter10 {
+  0% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(1300px) rotatez(360deg) rotatey(180deg);
+  }
+}
+.seconddiv {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+.bdayimg {
+  width: 420px;
+}
+.thirddiv {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.thirddiv li {
+  list-style-type: none;
+  font-size: 3.4rem;
+  font-family: serif;
+  font-weight: bold;
+  color: #1c2449;
+}
+
+.butt1 {
+  font-size: 1.3rem;
+  background-color: palevioletred;
+  color: white;
+  font-family: cursive;
+  padding-left: 35px;
+  padding-right: 35px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  border: 2px solid black;
+  margin-top: 40px;
+  animation-name: button1;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  z-index: -1;
+}
+
+@keyframes button1 {
+  0% {
+    transform: rotate(6deg);
+  }
+  50% {
+    transform: scale(1) rotate(-5deg);
+  }
+  100% {
+    transform: rotate(6deg);
+  }
+}
+
+/* SECTION 2 STARTED */
+
+.imgcont {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.bulb1 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+}
+.bulb2 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.1s;
+}
+.bulb3 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.2s;
+}
+.bulb4 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.3s;
+}
+.bulb5 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.4s;
+}
+.bulb6 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.5s;
+}
+.bulb7 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.6s;
+}
+.bulb8 {
+  width: 50px;
+  transform: rotatez(180deg);
+  animation: blink;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-delay: 0.7s;
+}
+
+@keyframes blink {
+  0% {
+    filter: grayscale(0%);
+  }
+  50% {
+    filter: grayscale(100%);
+  }
+  100% {
+    filter: grayscale(0%);
+  }
+}
+
+.notes {
+  display: block;
+  background-color: rgb(145, 224, 255);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90%;
+  transform: translate(-50%, -50%);
+  border-radius: 20px;
+  overflow: hidden;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  z-index: -1;
+}
+.notes p {
+  font-weight: bold;
+  font-style: italic;
+  font-size: 1.2rem;
+  width: 90%;
+  text-align: justify;
+  word-spacing: 2px;
+}
+.dummy {
+  animation-name: typing;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes typing {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.banner {
+  width: 90%;
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.lightbutt {
+  position: absolute;
+  bottom: 2%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: black;
+  font-size: 1.3rem;
+  font-weight: bold;
+  font-family: cursive;
+  background-color: pink;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid white;
+}
